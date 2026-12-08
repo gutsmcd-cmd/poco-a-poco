@@ -8,11 +8,11 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['icons/*.png'],
       manifest: {
-        name: 'ポコ・ア・ポコ スペイン語',
+        name: 'Poco a Poco',
         short_name: 'Poco a Poco',
         description:
-          'スペイン語を少しずつ。無料・広告なし・ログイン不要・オフライン対応。Spanish little by little — free, no ads, no login, offline.',
-        lang: 'ja',
+          'Spanish little by little — free, no ads, no login, offline.',
+        lang: 'en',
         theme_color: '#B8322A',
         background_color: '#FBF6EE',
         display: 'standalone',

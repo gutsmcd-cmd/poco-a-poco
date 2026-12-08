@@ -23,7 +23,7 @@ export const INTERVAL_DAYS = [0, 1, 2, 4, 8, 16];
 export const MAX_BOX = 5;
 
 function defaults(): State {
-  return { lessonsDone: [], items: {}, rate: 0.9, lang: 'ja', voiceNoticeDismissed: false };
+  return { lessonsDone: [], items: {}, rate: 0.9, lang: 'en', voiceNoticeDismissed: false };
 }
 
 function load(): State {

@@ -680,7 +680,7 @@ app.addEventListener('click', (ev) => {
       render();
       break;
     case 'lang':
-      setLang(el.dataset.lang === 'en' ? 'en' : 'ja');
+      setLang(el.dataset.lang === 'ja' ? 'ja' : 'en');
       render();
       break;
     case 'reset':
